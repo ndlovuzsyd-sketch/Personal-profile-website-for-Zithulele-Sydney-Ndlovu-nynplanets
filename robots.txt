@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ndlovuzsyd-sketch.github.io/my-website/sitemap.xml
+Sitemap: https://ndlovuzsyd-sketch.github.io/Personal-profile-website-for-Zithulele-Sydney-Ndlovu-nynplanets/sitemap.xml
